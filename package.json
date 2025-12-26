@@ -1,0 +1,29 @@
+{
+  "name": "cultivation-rpg",
+  "version": "0.1.0",
+  "description": "修仙世界模拟游戏 - 回合制放置类修仙游戏",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "test:unit": "jest --testPathPattern=tests/unit",
+    "test:property": "jest --testPathPattern=tests/property",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage"
+  },
+  "keywords": [
+    "game",
+    "cultivation",
+    "rpg",
+    "cocos-creator",
+    "wechat-minigame"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/jest": "^29.5.12",
+    "fast-check": "^3.15.0",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.2",
+    "typescript": "^5.3.3"
+  }
+}

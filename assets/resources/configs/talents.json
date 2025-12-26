@@ -1,0 +1,114 @@
+{
+  "version": "1.0.0",
+  "description": "天赋配置",
+  "attributeRanges": {
+    "constitution": {
+      "name": "体质",
+      "description": "影响生命值和抗性",
+      "min": 1,
+      "max": 100
+    },
+    "comprehension": {
+      "name": "悟性",
+      "description": "影响修炼速度和技能领悟",
+      "min": 1,
+      "max": 100
+    },
+    "luck": {
+      "name": "气运",
+      "description": "影响事件触发和奇遇概率",
+      "min": 1,
+      "max": 100
+    },
+    "charisma": {
+      "name": "魅力",
+      "description": "影响社交和招募",
+      "min": 1,
+      "max": 100
+    },
+    "aptitude": {
+      "name": "根骨",
+      "description": "影响境界突破和潜力",
+      "min": 1,
+      "max": 100
+    }
+  },
+  "raceModifiers": {
+    "human": {
+      "name": "人族",
+      "description": "平衡发展，适应性强",
+      "modifiers": {
+        "constitution": 0,
+        "comprehension": 5,
+        "luck": 5,
+        "charisma": 5,
+        "aptitude": 0
+      },
+      "baseLifespan": 80,
+      "spiritualRootChance": 10
+    },
+    "demon": {
+      "name": "妖族",
+      "description": "体质强健，寿命较长",
+      "modifiers": {
+        "constitution": 15,
+        "comprehension": -5,
+        "luck": 0,
+        "charisma": -5,
+        "aptitude": 10
+      },
+      "baseLifespan": 150,
+      "spiritualRootChance": 30
+    },
+    "spirit": {
+      "name": "灵族",
+      "description": "天生灵慧，修炼迅速",
+      "modifiers": {
+        "constitution": -10,
+        "comprehension": 20,
+        "luck": 10,
+        "charisma": 0,
+        "aptitude": 5
+      },
+      "baseLifespan": 100,
+      "spiritualRootChance": 50
+    }
+  },
+  "attributeGrades": [
+    {
+      "name": "废柴",
+      "range": [1, 10],
+      "color": "#808080"
+    },
+    {
+      "name": "普通",
+      "range": [11, 30],
+      "color": "#FFFFFF"
+    },
+    {
+      "name": "良好",
+      "range": [31, 50],
+      "color": "#00FF00"
+    },
+    {
+      "name": "优秀",
+      "range": [51, 70],
+      "color": "#0080FF"
+    },
+    {
+      "name": "卓越",
+      "range": [71, 85],
+      "color": "#8000FF"
+    },
+    {
+      "name": "天才",
+      "range": [86, 95],
+      "color": "#FF8000"
+    },
+    {
+      "name": "妖孽",
+      "range": [96, 100],
+      "color": "#FF0000"
+    }
+  ]
+}
